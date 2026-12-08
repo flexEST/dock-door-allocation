@@ -1,0 +1,13 @@
+{
+  "doors": [
+    { "id": "A", "equipment": ["lift", "cold"], "turnaround": 10 },
+    { "id": "B", "equipment": ["lift"], "turnaround": 5 }
+  ],
+  "visits": [
+    { "id": "dry", "start": 480, "end": 515, "requires": ["lift"] },
+    { "id": "refrigerated", "start": 490, "end": 515, "requires": ["lift", "cold"], "priority": 3 },
+    { "id": "late-dry", "start": 520, "end": 550, "requires": ["lift"] },
+    { "id": "overflow-cold", "start": 510, "end": 530, "requires": ["cold"] },
+    { "id": "bulk", "start": 560, "end": 600, "requires": ["crane"] }
+  ]
+}
